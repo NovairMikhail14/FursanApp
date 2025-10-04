@@ -1,0 +1,307 @@
+//// 30/// 12
+add privacy policy screen
+make website for privacy policy
+add webview package access privacy policy website from the app
+
+
+
+
+/// 10  m list for the user and cache it
+        working on the search logic for new items and register it and old and
+        integrate it with the server and handle its errors states when no connections or invalid response
+        add logout domain data layers and its layers and integrate it with the server
+
+/// 17  create list for the user and cache it
+        working on the search logic for new items and register it and old and
+        integrate it with the server and handle its errors states when no connections or invalid response
+        add logout domain data layers and its layers and integrate it with the server
+        add delete account screen and integrate it with the server and
+        integrate the sign up apis tell amr for some errors and handle them again after last edit
+
+
+        reply on app store team and changed the meta data for the app
+        and the images for one time and remove the images for
+        apple watch create new images for ipad iphone with the new requirements
+        test the app in different devices for last time
+        submit the app for last time and get approved
+
+01024264021
+
+register and create mod
+add login use case and signup use case
+abstract and implemented repositories for signUp and login
+add login and signup serviceLocators
+create guestState and userState and cache them in the app
+check on userState when the user open the app and get user data if there is
+add validation on each of book a tour and book a visa and user profile
+   ask user to login or signup new account when he enter any of that
+
+///
+finish visa reservation screen and its integration
+make tour details Screen
+domain layer in home screen (get home data useCase - repo )
+data layer in home screen (gallery model - home repository)
+add home service locator
+add home controllers (handle home loading state but still need handle more states)
+add explore iraq icon empty screen
+make modifications which amal asked
+splash screen and logo
+
+ /// make make form registration screen integration
+
+/// handle loading screen 20/12
+
+9:20 Am
+5:00 Pm
+
+
+10:00 Am
+5:00 Pm
+
+
+/// handle loading screen 20/12
+/// make visa details  Screen
+/// handle loading screen 20/12
+/// make re
+///
+/////////////  12/16/2024
+
+-add get_it packages to make dependency Injections
+-make service locators for tours and visa
+-make repositoris and models files for
+
+
+
+////////////
+1- make MakeTourResevation model
+2- make MakeVisaResevation model
+3- make tour repository
+4- make visa repository
+- write tours use cases and its files
+1- get_all_tours_use_case
+2- get_tour_details_use_case
+3- make_reservation_use_case
+- write visa use cases and its files
+1- get_all_visas_use_case
+2- get_visa_details_use_case
+3- make_reservation_use_case for visa
+- make controllers (cubits files and state files )
+add 3 controllers for visas (6 files )
+add 3 controller for tours (6 files)
+
+
+/////////////  12/17/2024
+
+9:20 Am
+5:00 Pm
+
+
+
+- use url_launcher package to navigate to whatsApp
+- add whatsApp button to get the user to open whatsApp Application and go to chat with specific number
+- add carousel_slider: ^5.0.0 to scroll in collection of images
+- add Alexandria Font files and use it in themes
+- change in the style as the new requirements (offers, trips,visas ,profile)
+- add make a call logic and icons
+
+
+
+
+
+
+
+
+
+
+
+
+9:40 Am
+6:00 Pm
+/////////////  12/15/2024
+
+- remove cementtech products screen
+- change cementtch profile icon
+- work on cementtech auto fill
+- add dartz package
+- make tours model
+- make tourDetails model
+- make visa model
+- make visa details model
+- add data_connection_checker_tv package to check the networkInfo
+- add
+
+all works in UI till I get the API
+I used Dummy data to work
+- build home Screen UI no integrations
+- build login Screen UI no integrations
+- build visa Screen UI no integrations
+- build tours Screen UI no integrations
+- build offers Screen UI no integrations
+- build best_destinations Screen UI no integrations
+
+In general without details
+  - build home Screen UI no integrations
+- build login Screen UI no integrations
+
+9:20 Am
+to
+6:5
+In general make The Skeleton of the app or initialize it
+
+  Customizations for  Two default appBars
+  one for All Screens Around the app
+  one for home Screens
+  Add Custom Navigation bar Using animated_bottom_navigation_bar package
+  Add Language Screen UI To toggle Between 2 LAnguage Using intl package
+  Add Routes Map to navigate between Screens using page_transition package
+  Add Routes Map to navigate between Screens using page_transition package
+  Add flutter_svg package to handdle SVG Images
+  Add flutter_screenutil package to make the app responsive
+  Create Class appSizes To make consistent sizes around the app
+  add Many Customization Widgets which i had written before
+  Add shared_preferences as a local storage and create ChacheKeys Enums with standers values
+  Add standers words in 2 language AR EN
+  for more variety of Icons add iconsax
+
+
+
+
+In general (structure of the app was set up and initializing core
+components required for most of all screens and routing ) .
+
+Some Details as i remember
+-custom appbars: Two custom app bars were implemented:
+-a default_app bar for use across all screens.
+-a specific_app bar designed for the home screen,profileScreen,notification_screen_favourite_Screen.
+-a custom Bottom Navigation Bar
+- add animated_bottom_navigation_bar package
+- to create a dynamic and interactive navigation bar for improved user experience.
+
+- I added the page_transition package enhancing the visual flow between screens.
+
+- language toggle UI
+ developed a language toggle screen with the intl package,
+ allowing users to easily switch between Arabic and English.
+
+-integrated the flutter_screenutil package to work on different devices.
+
+- I added an customized appSizes class to define and manage consistent sizes across the app
+
+- I added the flutter_svg package to handle scalable vector graphics
+
+- I add shared_preferences  as a local storage and
+    build CacheKeys enum for standardized local storage key management.
+
+- add the iconsax package to provide a wider selection of icons
+
+- i added intl package for multi language support
+ I added standard words in both Arabic and English
+
+ - added cairo font
+ - add poppins font
+ - add poppins font
+ - add customization theme for many parts of the app
+
+- I added splash Screen logo
+- implement loginScreen
+- implement navigationScreen
+
+
+-2 actor
+student
+
+instractor
+ (
+ -login
+ - sing in
+ - start meeting for speific time
+ - record lec and download it
+ - white board
+ - share screen
+ - camera
+ - audio
+ - chat
+ - after every meeting i send to back number of hours and number of student
+ - teacher can close camera and adio for any student
+ - teacher can ban student
+ - teacher can send stiker if the teacher answer will
+ - teacher can left the student to choose the answer or write it using pen
+ )
+
+student
+(
+login with code
+choose question
+chat
+rasie hand
+share screen
+open audio
+open camera
+
+)
+
+ (
+ - view all active teacher in meetings
+ - can enter the meeting without announcement to the users of meeting
+ - some summary and statistics  view teacher data
+ -
+ )
+
+ generate code
+tea
+
+ dash board
+  super admin
+
+
+            ====================================  mobile  web  =========================================
+
+
+1- admin login
+2- dashboard
+3- active meetings
+4- view meetings
+5- teacher details
+6- teacher report
+
+
+                          ================== mobile student app ==================
+
+1- student login using code one ==> sub screen ( if code not true)
+2- waiting screen till teacher accept or reject
+3- meeting screen  => actions  ( open camera - share screen - open audio - raise hand - quite )
+4- camera screen
+5- share system screen
+6- splash screen
+
+                   -----------------------  mobile APIS  ---------------------------
+
+1- login using code (code - student name)
+2- pusher push notification channel for check if the user accept the request from student
+3- APIS for Streaming&chat  (webSoket & agora)
+4- get meeting data
+
+
+                          ================== mobile teacher app ==================
+
+1- splash screen
+2- login (email password)
+3- dashboard Screen
+4- start meeting screen (choose time - data - generate code screen )
+5- meeting screen (record option - split screen to the number of users- open camera - audio )
+6- select students and add permission screen to choose questions
+7- white board screen
+8- download and save the record
+
+
+                          ----------------------- APIS ---------------------------
+1- login password and e mail
+2- generate meeting with code api
+3- APIS for Streaming (webSoket & agora)
+4- get meeting data
+5- permission api
+
+
+
+
+gen
